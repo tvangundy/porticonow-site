@@ -3,18 +3,18 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-    <meta name="description" content="Your personal data belongs in your home. Not as a hobby. As the place your own copy lives.">
+    <meta name="description" content="Why Portico Works builds private Porticos you host—shared only with people you invite. Stay in charge of your data, including a safer place for your children.">
     <meta name="theme-color" content="#050505">
     <meta name="mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <meta name="apple-mobile-web-app-title" content="Portico Now">
-    <meta property="og:title" content="Portico Now — Keep your data at home">
-    <meta property="og:description" content="The cloud was a shortcut. It is not where your life should be kept.">
+    <meta property="og:title" content="Portico Now — Why we do this">
+    <meta property="og:description" content="Private Porticos you host where it fits—cloud, edge, or home—shared only with the people you invite.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://porticonow.com/">
     <meta property="og:image" content="https://porticonow.com/logo.png">
-    <title>Portico Now — Keep your data at home</title>
+    <title>Portico Now — Why we do this</title>
     <link rel="icon" href="/favicon.ico" sizes="32x32">
     <link rel="icon" href="/favicon.svg" type="image/svg+xml">
     <link rel="shortcut icon" href="/favicon.ico">
@@ -31,27 +31,70 @@
   </head>
   <body>
     <header class="site-header">
-      <div class="brand-cluster">
-        <a class="wordmark-logo" href="https://api.porticoworks.dev/app/#/login" aria-label="Sign in to Portico">
-          <img class="brand-logo" src="logo.png" width="32" height="32" alt="">
-        </a>
-        <a class="wordmark" href="/" aria-label="Portico Now">
-          <span>Portico Now</span>
-        </a>
-      </div>
+      <a class="wordmark" href="#top" aria-label="Portico Now">
+        <img class="brand-logo" src="logo.png" width="36" height="36" alt="">
+        <span>Portico Now</span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="#default">Problem</a>
+        <a href="#stakes">Stakes</a>
+        <a href="#instead">Instead</a>
+        <a href="#placement">Placement</a>
+        <a class="nav-join" href="#join">Join</a>
+      </nav>
     </header>
 
-    <main id="top" class="essay">
-      <article aria-labelledby="essay-title">
-        <header class="essay-header">
-          <p class="eyebrow">A plain case for home data</p>
-          <h1 id="essay-title">We are storing our lives in the wrong place.</h1>
-        </header>
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow">Why we do this</p>
+          <h1 id="hero-title">You should decide<br><em>where your Portico lives.</em></h1>
+          <p class="lede">
+            We build private Porticos you host—shared only with the people you invite—
+            so families and small teams stay in charge of their own data, including a safer
+            place for what belongs to their children.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="https://web.porticoworks.dev/beta/">
+              Volunteer as a beta tester
+            </a>
+            <a class="text-link" href="https://porticoworks.dev/">Visit Portico Works →</a>
+          </div>
+        </div>
+        <div class="hero-art" data-agents-diagram>
+          <div class="hero-glow hero-glow-green"></div>
+          <div class="hero-glow hero-glow-cyan"></div>
+          <div class="agents-panel">
+            <p class="agents-kicker">The idea</p>
+            <h2 class="agents-title">Collaborate through private Porticos</h2>
+            <svg viewBox="-320 -320 640 640" role="img"
+                 aria-label="Seven people in a circle, each with their own Portico. Colored conversations connect invited people to one host's Portico.">
+              <defs>
+                <filter id="agents-glow" filterUnits="userSpaceOnUse" x="-340" y="-340" width="680" height="680">
+                  <feGaussianBlur stdDeviation="5" result="b"/>
+                  <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+                </filter>
+              </defs>
+            </svg>
+            <p class="agents-note">A conversation lives on the host's Portico. You invite others; they reach it through a private tunnel.</p>
+            <div class="agents-legend" aria-live="polite"></div>
+            <div class="agents-controls">
+              <button type="button" data-action="pause" aria-pressed="false">Pause</button>
+              <button type="button" data-action="single" aria-pressed="false">One at a time</button>
+              <button type="button" data-action="step">Next conversation</button>
+            </div>
+          </div>
+        </div>
+      </section>
 
-        <section class="essay-body">
-          <p class="lead">
-            Most of your personal data is not in your house. It is distributed around the world on computers owned by
-            companies you have an account with. You use your personal credentials to login and access your personal data that you share with them.
+      <section class="prose" id="default" aria-labelledby="default-title">
+        <p class="section-number">01 / The default</p>
+        <div>
+          <h2 id="default-title">Most software keeps the cabinet.</h2>
+          <p>
+            When you add something to a grocery list, upload a photo, or send a message through a popular app,
+            that information is copied to a data center. The company runs the software, holds a copy of your data,
+            and gives you access through an account.
           </p>
           <p>
             It is a little like living in a house with glass walls. The photo album on the coffee table, the list on the
@@ -64,14 +107,6 @@
             <figcaption>Nobody broke in. The walls were never solid.</figcaption>
           </figure>
 
-          <h2>What is actually happening</h2>
-          <p>
-            When you add something to a grocery list, upload a photo, or send a message through a popular app, that
-            information is copied to a data center. The company runs the software, holds a copy of your data and gives you access through an account.
-          </p>
-          <p>
-            This is the default design of modern software. Build the app in the cloud. Store the data in the cloud. Charge for the service, sell ads, or both.
-          </p>
           <p>
             For a while, this seemed fine. Then came the leaks — passwords, photos, medical records, home addresses,
             spilled by the millions because everyone's data was in the same place. And quieter than the leaks: the sense
@@ -88,18 +123,6 @@
             <figcaption>You have a login. They have the cabinet.</figcaption>
           </figure>
 
-          <h2>Why the current direction fails</h2>
-          <p>
-            When your data lives on someone else's computers, your access is conditional. They can change the terms.
-            They can raise the price. They can shut the product down. They can lock you out of an account because their
-            automated system flagged something.
-          </p>
-          <p>
-            You do not need to believe anyone means harm for this to be a problem. You only need to notice that your
-            household does not hold a copy of its own history. The photos from your child's first year. The messages
-            with a parent who has passed. The list your partner edited last Tuesday. They exist as entries in someone
-            else's database.
-          </p>
           <p>
             We call that place the cloud, which makes it sound like weather. It is a building. Your boxes sit on its
             shelves, next to millions of other families' boxes, and the people who work there walk the aisles.
@@ -109,79 +132,107 @@
             <img src="cartoons/cartoon-cloud-warehouse.png" width="1280" height="720" alt="People in a long warehouse aisle open boxes of drawings and letters beneath a small cloud.">
             <figcaption>The cloud is a building. Your boxes are on the shelves.</figcaption>
           </figure>
+        </div>
+      </section>
 
+      <section class="prose stakes" id="stakes" aria-labelledby="stakes-title">
+        <p class="section-number">02 / What is at stake</p>
+        <div>
+          <h2 id="stakes-title">Including a safer place for our children.</h2>
           <p>
-            That is a fragile way to live in a digital world. Fragile for families. Fragile for communities. Fragile
-            for anyone who expects their records to outlast a product roadmap.
+            This is not only about passwords and shopping lists. It is about the photos from a child's first year,
+            the messages with a parent who has passed, the school drawings, the family thread that holds a household
+            together. Those records should not exist only as entries in someone else's database — next to millions of
+            other families — by default.
           </p>
+          <p>
+            Children do not get to choose the shelves their lives sit on. Adults do. We need places where what belongs
+            to them is held under invite control: you decide who comes in, for what, and nothing else. Friendship is not
+            a free pass into the cabinet.
+          </p>
+          <p>
+            That is a fragile way to live if the only option is a company warehouse. Fragile for families. Fragile for
+            anyone who expects their records to outlast a product roadmap.
+          </p>
+        </div>
+      </section>
 
-          <h2>What we need instead</h2>
+      <section class="prose" id="instead" aria-labelledby="instead-title">
+        <p class="section-number">03 / What we build instead</p>
+        <div>
+          <h2 id="instead-title">A Portico you host. An invite at the door.</h2>
           <p>
-            We need to collect our own data at our own homes.
-          </p>
-          <p>
-            Not as a political statement. Not as nostalgia for the 1990s. As infrastructure — the same way we expect
-            running water, electricity, a roof that keeps rain out, and walls nobody can see through. Your personal data
-            should have a physical home that you control. A computer in your house, or your office, where the default
-            copy lives.
+            Portico Works is changing where applications are designed to run. Instead of one company cloud for everyone,
+            we build around private Porticos you host — shared only with the people you invite.
           </p>
           <p>
             Sharing should work like a front door. You invite someone in. They get access to what you chose. Everyone
             else stays outside. The internet helps people reach the door. It should not be the vault where your life is
-            kept.
+            kept by default.
           </p>
 
           <figure class="essay-figure">
             <img src="cartoons/cartoon-home-door.png" width="1280" height="720" alt="One person stands at the open door of a dark house while a crowd waits outside.">
-            <figcaption>Solid walls. One open door. You decide who comes in.</figcaption>
+            <figcaption>One open door. You decide who comes in.</figcaption>
           </figure>
 
+          <p>
+            Each of us needs our own Portico: a place that keeps the data we treasure, and a doorway that lets us share
+            it directly with the people we choose. No central warehouse holding everyone's boxes. Just many Porticos,
+            each kept by its host, connected wherever their owners decide.
+          </p>
+        </div>
+      </section>
+
+      <section class="prose" id="placement" aria-labelledby="placement-title">
+        <p class="section-number">04 / Where it runs</p>
+        <div>
+          <h2 id="placement-title">Edge when you want the disk nearby. Cloud when you need distance.</h2>
+          <p>
+            The same Portico can live on hardware you keep — at home, in an office, in a workshop — or as a Cloud Agent
+            we host for you. The invite model does not change. What changes is whose computer holds the disk, and how
+            close that place sits to the rest of your life.
+          </p>
+          <p>
+            Run Edge when you want the default copy on premises you control. Run a Cloud Agent when you are working with
+            people who should not reach your house or your office network — a separate Portico with its own door, still
+            yours to invite into.
+          </p>
           <p>
             This is not about refusing the cloud entirely. Coordination still matters. Accounts still matter. Discovery
-            still matters. But the center of gravity moves. Your home holds the data. The cloud helps people find each
-            other and connect.
+            still matters. But the center of gravity moves: <strong>you</strong> decide where each Portico lives, and who
+            gets through the door.
           </p>
+        </div>
+      </section>
+
+      <section class="join" id="join" aria-labelledby="join-title">
+        <p class="section-number">05 / Join</p>
+        <div>
+          <h2 id="join-title">This is why we do it. Come with us.</h2>
           <p>
-            Each of us needs our own agent: a place at home that keeps the data we treasure, and a portico that lets
-            us share it directly with the people we choose. No central warehouse holding everyone's boxes. Just many
-            homes, each keeping its own, connected wherever their owners decide.
+            We are not asking you to trust a slogan. We are asking you to look at where your data lives today — whose
+            building, whose shelves, whose walls — and decide if that is where you want it in ten years. Especially for
+            the people who cannot choose for themselves yet.
           </p>
-
-          <figure class="essay-figure agents-figure" data-agents-diagram>
-            <div class="agents-panel">
-              <svg viewBox="-320 -320 640 640" role="img"
-                   aria-label="Seven people in a circle, each with their own agent. Colored conversations connect invited people to one host's agent.">
-                <defs>
-                  <filter id="agents-glow" filterUnits="userSpaceOnUse" x="-340" y="-340" width="680" height="680">
-                    <feGaussianBlur stdDeviation="5" result="b"/>
-                    <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
-                  </filter>
-                </defs>
-              </svg>
-              <div class="agents-legend" aria-live="polite"></div>
-              <div class="agents-controls">
-                <button type="button" data-action="pause" aria-pressed="false">Pause</button>
-                <button type="button" data-action="single" aria-pressed="false">One at a time</button>
-                <button type="button" data-action="step">Next conversation</button>
-              </div>
-            </div>
-            <figcaption>Everyone has their own agent. Each conversation lives on the host's — guests come to that door.</figcaption>
-          </figure>
-
-        </section>
-
-        <footer class="essay-cta">
           <p class="cta-lede">
-            Portico Works is building toward this — private places for your data, shared only with the people you invite.
+            If that lands, help us build it — or try what is already shipping.
           </p>
           <div class="cta-actions">
-            <a class="button button-primary" href="https://porticoworks.dev/">Visit Portico Works</a>
+            <a class="button button-primary" href="https://web.porticoworks.dev/beta/">Volunteer as a beta tester</a>
+            <a class="button button-light" href="https://web.porticoworks.dev/start/">Quick Start</a>
+            <a class="button button-light" href="https://porticoworks.dev/">Portico Works</a>
+            <a class="button button-light" href="https://ourportico.com/">Family stories</a>
           </div>
-        </footer>
-      </article>
+        </div>
+      </section>
     </main>
 
-    <footer class="site-footer">
+    <footer>
+      <a class="wordmark wordmark-footer" href="#top">
+        <img class="brand-logo" src="logo.png" width="32" height="32" alt="">
+        <span>Portico Now</span>
+      </a>
       <p>
         A project from
         <a class="text-link" href="https://porticoworks.dev/">Portico Works, LLC</a>
