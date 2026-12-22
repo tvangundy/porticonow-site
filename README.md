@@ -11,6 +11,8 @@ Why-we-do-this site for [porticonow.com](https://porticonow.com) — a convictio
 
 No build tools. Preview with `task preview` (http://localhost:4322). Override the port with `task preview PORT=8080`.
 
+Analytics uses the shared Portico Tag Manager container, loaded only after a visitor allows analytics cookies. Global Privacy Control and Essential only keep analytics off. Tracked URLs omit query strings, fragments, and email addresses. Local preview stays quiet unless the URL includes `?analytics_debug=1`.
+
 ## Publish on GitHub Pages
 
 1. Repository: `tvangundy/porticonow-site` (public), branch `main`.
